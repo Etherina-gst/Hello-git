@@ -11,3 +11,7 @@ void Hi() {
 void Goodbye() {
     std::cout << "Goodbye, Git!" << std::endl;
 }
+
+void Bye() {
+    std::cout << "Bye, Git!" << std::endl;
+}
