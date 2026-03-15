@@ -1,11 +1,7 @@
 #include<iostream>
 
 void Hello() {
-<<<<<<< HEAD
     std::cout << "Hello, Git! v3" << std::endl;
-=======
-    std::cout << "Hello, Git! v3" << std::endl;
->>>>>>> master
 }
 
 void Hi() {
