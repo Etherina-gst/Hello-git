@@ -1,7 +1,7 @@
 #include<iostream>
 
 void Hello() {
-    std::cout << "Hello, Git! v3" << std::endl;
+    std::cout << "Hello, GitHub! v3" << std::endl;
 }
 
 void Hi() {
